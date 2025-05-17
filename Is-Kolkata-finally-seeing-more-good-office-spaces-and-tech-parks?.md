@@ -6,11 +6,11 @@ Compared to how things used to be a few years back, the infrastructure seems bet
 
 But I’m curious for those of you working out of Salt Lake, New Town, or even central Kolkata:
 
-How do you feel about the office space scene lately?
+* How do you feel about the office space scene lately?
 
-Are the new buildings and tech parks worth it?
+* Are the new buildings and tech parks worth it?
 
-And how’s the daily commute holding up these days?
+* How’s the daily commute holding up these days?
 
 Also, for anyone like me who occasionally works out of shared spaces, I recently came across a few good [coworking spaces in Kolkata Salt Lake City](https://www.exospace.in/locations/coworking-space-in-kolkata) options, and was surprised by how decent they’ve become. Sharing experiences and recommendations would be great if you have any.
 
