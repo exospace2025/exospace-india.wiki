@@ -1,0 +1,7 @@
+Let me tell you, I’ve been seriously considering whether it makes sense to buy an [office space in bhubaneswar](https://www.exospace.in/locations/coworking-space-in-bhubaneswar) or just stick to renting for now. The city’s been growing faster than people outside [u/Odisha](https://www.reddit.com/user/Odisha/) probably realize. A lot of IT firms, startups, and even small logistics and finance companies from other states are starting operations here, especially in areas like [u/Patia](https://www.reddit.com/user/Patia/), [u/Chandrasekharpur](https://www.reddit.com/user/Chandrasekharpur/), and [u/Esplanade](https://www.reddit.com/user/Esplanade/).
+
+The prices aren’t sky-high yet like Bangalore or Hyderabad, but there’s a visible increase over the last couple of years. Some local real estate folks I spoke to are saying that with the Smart City initiatives and upcoming infrastructure projects, Bhubaneswar is set to see even more business parks and commercial spaces in the next 3-5 years.
+
+But here’s the thing with more [coworking spaces in Bhubaneswar](https://www.exospace.in/) popping up, it’s making me rethink whether buying makes sense right now or if flexible options might be smarter for the short term. Especially if you’re a startup or a small team where you don’t want to get locked into a big property investment straight away.
+
+Anyone else here exploring the same? Would love to hear what others think if you’ve bought office property here, was it worth it? Or are coworking setups working better for you these days?
