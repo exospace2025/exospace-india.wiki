@@ -1,0 +1,5 @@
+Let me tell you I’ve been noticing a lot of buzz around Bhubaneswar lately. New IT companies, digital agencies, and even a few fintech startups are quietly setting up offices here. Especially around Patia, Chandrasekharpur, and Esplanade.
+
+With all the Smart City projects, improved infrastructure, and affordable [office space in bhubaneswar](https://www.exospace.in/) options compared to other cities, it feels like Bhubaneswar is finally stepping into the startup scene. Plus, coworking spaces and flexible office setups are popping up everywhere, which wasn’t really the case a few years ago but at the same time, I wonder if it’s still too early to call it a proper startup hub. The ecosystem is growing sure but is it enough to sustain and scale businesses long-term, like in Bangalore or Hyderabad?
+
+Would love to hear what others think if you’re running a business, working remotely, or part of a new setup here, how’s your experience been? Is Bhubaneswar becoming startup-friendly, or is the real wave still a few years away?
