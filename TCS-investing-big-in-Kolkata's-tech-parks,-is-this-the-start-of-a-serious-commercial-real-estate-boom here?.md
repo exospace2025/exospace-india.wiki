@@ -1,0 +1,9 @@
+Just came across the news about [TCS ](https://economictimes.indiatimes.com/tata-consultancy-services-ltd/stocks/companyid-8345.cms)investing over ₹4,500 crore in real estate expansion across India, and it caught my eye that a big chunk of it is going into Kolkata.
+
+Apparently, they're developing 30 acres of office space in Sanchita Park and Bengal Silicon Valley Hub, aiming to add 16,500 seats over the next few years, with 12,500 becoming operational by 2025 itself. That's a pretty bold move and honestly feels like it could seriously reshape the city's commercial property market.
+
+As someone who's been seeing a rise in [coworking space options in Kolkata](https://www.exospace.in/locations/coworking-space-in-kolkata), especially in Sector 5 and New Town, it makes me wonder how this move is going to affect local office rental trends. Rents here are still way more affordable than Bangalore or [Hyderabad](https://www.exospace.in/locations/coworking-space-in-hyderabad), but with this kind of large-scale investment, will we start seeing a surge too?
+
+Also curious how's everyone else feeling about the [office space](https://www.exospace.in/locations/coworking-space-in-kolkata) situation in Kolkata these days? Are traditional offices making a comeback post-remote work, or are most people still preferring [coworking spaces](https://www.exospace.in/) for flexibility and lower overhead?
+
+Would be great to hear thoughts from folks working in Sector 5, New Town, or anywhere around. How's your current office setup? Any new coworking places you'd recommend? If anyone's on the lookout for new workspaces, I recently found a list of decent coworking options in Salt Lake and New Town.
