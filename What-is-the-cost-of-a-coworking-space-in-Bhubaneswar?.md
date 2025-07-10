@@ -1,0 +1,5 @@
+As you know, in the present scenario, Odisha and the heart of the city, Bhubaneswar, are booming in the current market for commercial real estate. Many startups are launching their sub-branches in Bhubaneswar, mainly focusing on Esplanade, Rasulgarh, Chandrasekharpur, and Patia. As you know, in the present scenario, Odisha and the heart of the city, Bhubaneswar, are booming in today's market in the commercial real estate. Many startups launch their sub-branches in Bhubaneswar. Majorly focusing on Esplanade, Rasulgarh, Chandrasekharpur and Patia.
+
+[Coworking space](https://www.exospace.in/locations/coworking-office-space-in-hyderabad) rates in Bhubaneswar typically start from INR 5,000 to INR 10,000 per seat per month, depending on location, amenities, and workspace type. Premium coworking spaces in prime areas like Patia or Rasulgarh may vary.
+
+For more details, click on the [best office space in bhubaneswar](https://www.exospace.in/)[Coworking space](https://www.exospace.in/locations/coworking-office-space-in-hyderabad)
