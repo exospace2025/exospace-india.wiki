@@ -1,0 +1,5 @@
+India’s office space industry is undergoing a massive shift, driven by the rise of remote work, the gig economy, and startup culture, which has led to an all-time high demand for flexible coworking spaces. According to industry reports, the Indian flexible workspace market is projected to grow at over 15–20% CAGR by 2027, with Tier-1 and Tier-2 cities leading the surge.
+
+For freelancers, [coworking spaces](https://www.exospace.in/) mean an escape from isolation and access to a professional network. For startups, they offer scalability, affordability, and infrastructure without the burden of long-term leases. The trend isn’t slowing down; if anything, the next five years will see coworking evolve into the default workspace model for modern professionals.
+
+Read more — [Where Freelancers Can Find Flexible Coworking Spaces?](https://www.exospace.in/post/flexible-coworking-spaces-suitable-for-freelancers-and-startups)
