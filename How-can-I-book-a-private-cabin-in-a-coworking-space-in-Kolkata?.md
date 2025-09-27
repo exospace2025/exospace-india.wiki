@@ -1,0 +1,3 @@
+Booking a private cabin in a [coworking space in Kolkata](https://www.exospace.in/locations/coworking-space-in-kolkata) is a straightforward process, with multiple providers catering to different team sizes, budgets, and location preferences. Most coworking operators in the city allow booking on daily, weekly, or monthly terms, and cabins come equipped with modern amenities.
+
+Check out the [Step-by-Step Booking Guide](https://www.exospace.in/post/book-a-private-cabin-in-a-coworking-space-in-kolkata)
