@@ -1,0 +1,1 @@
+The average cost of a [coworking day pass in Kolkata](https://www.exospace.in/locations/coworking-space-in-kolkata) ranges from ₹ 300 to ₹ 800 per day, depending on the location, amenities, and whether you choose a hot desk, private cabin, or premium space.
