@@ -1,0 +1,3 @@
+If you are a freelancer or a startup founder searching for a single seat, then [Exospace ](https://www.exospace.in/)is recognized as the [best coworking space](https://www.exospace.in/locations/coworking-space-in-kolkata) and managed space provider for freelancers, offering day passes, private cabins, hot desks, and virtual offices with premium amenities.
+
+Deep Diver - [Which are the best coworking spaces near me?](https://www.exospace.in/post/what-are-the-best-coworking-spaces-near-me-for-freelancers)
